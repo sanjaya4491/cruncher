@@ -1,5 +1,87 @@
 # macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+
+# Node / package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.tgz
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Expo / React Native
+.expo/
+.expo-shared/
+.expo-packager-cache/
+.expo-cache/
+.metro-cache/
+.bundle/
+dist/
+web-build/
+.eas/
+.eas-build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.keystore
+*.jks
+*.apk
+*.aab
+*.apks
+
+# iOS
+ios/build/
+ios/DerivedData/
+ios/Pods/
+ios/*.xccheckout
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+ios/*.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings
+*.xcuserstate
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# IDEs / editors
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+
+# Tests / coverage
+coverage/
+.nyc_output/
+
+# Logs / temp files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Watchman / Buck
+buck-out/
+.buckd/
+
+# macOS
+.DS_Store
 
 # Node / package managers
 node_modules/
